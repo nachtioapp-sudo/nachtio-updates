@@ -1,17 +1,17 @@
 {
-  "version": "1.3.4",
+  "version": "1.3.5",
   "installerUrl": "https://github.com/nachtioapp-sudo/nachtio-updates/raw/main/Nachtio-Setup.exe",
-  "installerSha256": "042e188892552567fa898aafff10479b4c44522ea1d1d5e2be7d35c23c09795a",
+  "installerSha256": "09339150ba4c2fe10742d41d7aa4066bd3d2fff6ecfa535efaa3b0959b80fd79",
   "changelog": [
     "🆕 NEU",
-    "Einfache Rechnung: Preise direkt beim Erstellen der Rechnung eingeben, entweder pro Person und Nacht oder als Gesamtpreis, ohne vorher Preise in der Wohnung zu hinterlegen",
-    "Nächte-Obergrenze auch für feste Tourismusabgaben (z. B. nur die ersten 5 Nächte); gilt auch bei Storno und Teilabreise",
+    "Wohnungstyp „Ohne Typ“ und „Sonstiges“ mit eigenem Kürzel",
+    "Kontrollfenster vor dem Fixieren: alle Angaben und mit/ohne MwSt auf einen Blick",
+    "„MwSt berichtigen“ für Rechnungen, die versehentlich ohne MwSt fixiert wurden",
     "🔧 VERBESSERUNGEN",
-    "Nach „Einstellungen bearbeiten“ und Speichern geht es direkt zurück zur Startseite",
-    "Altersgrenze für Kinder bei der prozentualen Tourismusabgabe genauer berücksichtigt",
-    "Rechnungsvorschau und Summen stimmen jetzt in allen Varianten überein",
+    "Steuerart besser gegen versehentliches Umstellen geschützt, Hinweis nach Wiederherstellen bei Abweichung",
     "🐛 FEHLERBEHEBUNGEN",
-    "Kalender-Darstellung korrigiert",
-    "Fehler behoben und Stabilität verbessert."
+    "„Storno bearbeiten“ konnte die Steuerart wechseln",
+    "MwSt-Aufstellung im Quartalsbericht hängt nicht mehr von der heutigen Einstellung ab",
+    "PDF-Vorschau erschien manchmal doppelt untereinander"
   ]
 }
